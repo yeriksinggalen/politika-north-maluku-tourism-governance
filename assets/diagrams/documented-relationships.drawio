@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io Desktop" version="28.2.7" type="device">
+  <diagram id="POLITIKA-Cases" name="Page-1">
+    <mxGraphModel dx="1400" dy="840" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;" vertex="1" parent="1">
+          <mxGeometry x="8" y="8" width="1384" height="844" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="1368" height="828" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F4F5;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="36" y="38" width="420" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="2017 · report obligation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="50" width="396" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="PRE-AMENDMENT / HISTORICAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F4F5;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="52" y="102" width="388" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Morotai Bupati&lt;br&gt;via DPMPTSP" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="56" y="150" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Governor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="286" y="150" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#414E56;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;dashPattern=7 5;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Six-month registration report" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F4F5;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="52" y="232" width="388" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Perbup 14/2017 p30; 15/2017 p46" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F4F5;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=15;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="52" y="273" width="388" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Current force and actual report unknown" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="56" y="308" width="380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="480" y="38" width="420" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="2025 · administrative recommendation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="492" y="50" width="396" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="RECITAL / PARTIAL SOURCE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="496" y="102" width="388" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Provincial&lt;br&gt;secretary" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="500" y="150" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Tidore&lt;br&gt;Kepulauan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="730" y="150" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#414E56;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;dashPattern=7 5;" edge="1" parent="1" source="16" target="17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="UPTD recommendation cited" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="496" y="232" width="388" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Perwali 41/2025 p1; Art2 p3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=15;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="496" y="273" width="388" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Original letter and actual operations unverified" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="500" y="308" width="380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="924" y="38" width="420" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="2016 · tripartite agreement" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="936" y="50" width="396" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="HISTORICAL REPORTED SIGNING" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="102" width="388" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="Ternate · Tidore · Halmahera Barat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="944" y="150" width="380" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="Ternate RPJMD pp114–115" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=15;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="940" y="273" width="388" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="One three-party agreement; outside window" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="944" y="308" width="380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="36" y="374" width="420" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="2022 · ESA MOI mechanism" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="386" width="396" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="FORMAL PROPOSED MoU" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="52" y="438" width="388" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="Halbar · Ternate · Tidore" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="486" width="380" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="Perbup 47/2022 Arts4–5 p5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=15;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="52" y="609" width="388" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="MoU intention, no signed instrument verified" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="56" y="644" width="380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="480" y="374" width="420" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="2025 · spatial planning linkage" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="492" y="386" width="396" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="FORMAL PROPOSAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="496" y="438" width="388" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="Halmahera&lt;br&gt;Timur" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="500" y="486" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="38" value="Pulau&lt;br&gt;Morotai" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="730" y="486" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="39" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#414E56;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;dashPattern=7 5;" edge="1" parent="1" source="37" target="38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="Fisheries and tourism complementarity" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=17;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="496" y="568" width="388" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="41" value="Perda 4/2025 annex p310" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8F0E6;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=15;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="496" y="609" width="388" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="Reciprocal commitment and delivery unknown" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="500" y="644" width="380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="43" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F2F7;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="924" y="374" width="420" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="44" value="2025 · KLHS consultation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="936" y="386" width="396" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="45" value="DOCUMENTED CONTEXT EVENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F2F7;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="438" width="388" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="46" value="Pulau Taliabu DLH · UGM · stakeholders" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=20;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="944" y="486" width="380" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="47" value="UGM 15 Oct; InfoPublik 2 Oct" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F2F7;strokeColor=none;strokeWidth=1.3;fontFamily=Arial;fontSize=15;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="940" y="609" width="388" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="48" value="One cross-sector event, not province-local" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#647781;strokeWidth=1.3;fontFamily=Arial;fontSize=14;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="944" y="644" width="380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="49" value="&lt;b&gt;Read each panel independently.&lt;/b&gt; Dashed arrows indicate direction of documentary remit or proposal, not delivered cooperation.&lt;br&gt;Boxes with several actors represent one multi-party record, not all pairwise ties. No eligible province–local joint tourism event has been verified in the 2025–2026 archive; coverage remains unknown." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#314C55;strokeWidth=1.3;fontFamily=Arial;fontSize=19;fontColor=#192F39;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="36" y="711" width="1308" height="102" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io Desktop" version="28.2.7" type="device">
+  <diagram id="politika-authority-evidence" name="Page-1">
+    <mxGraphModel dx="1200" dy="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;strokeWidth=2.4;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="8" y="8" width="1224" height="704" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;strokeWidth=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="1208" height="688" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Formal authority (de jure)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#467B80;strokeColor=#467B80;strokeWidth=1.7;fontFamily=Arial;fontSize=20;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;fontColor=#FFFFFF;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="45" y="45" width="354" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Documented policy commitment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#467B80;strokeColor=#467B80;strokeWidth=1.7;fontFamily=Arial;fontSize=20;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;fontColor=#FFFFFF;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="443" y="45" width="354" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Observable coordination evidence" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#467B80;strokeColor=#467B80;strokeWidth=1.7;fontFamily=Arial;fontSize=20;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;fontColor=#FFFFFF;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="841" y="45" width="354" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;Enacted legal text&lt;/b&gt;&lt;br&gt;National and regional authority&lt;br&gt;Assigned actor, legal action, function,&lt;br&gt;jurisdiction and applicable date" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=21;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="108" width="354" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;Official plans or instruments&lt;/b&gt;&lt;br&gt;Named counterpart, task, direction,&lt;br&gt;joint mechanism, reporting or financing&lt;br&gt;Separate named dyads from group scope" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=20;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="443" y="108" width="354" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;Signed or dated public records&lt;/b&gt;&lt;br&gt;Agreement, joint event, output,&lt;br&gt;monitoring or realized expenditure&lt;br&gt;Each type has a distinct evidentiary level" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=20;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="841" y="108" width="354" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=7 5;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=7 5;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Authority is not evidence&lt;br&gt;of local implementation." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCF0E8;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="300" width="354" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="A plan or generic mention is not&lt;br&gt;observed joint activity." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCF0E8;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="443" y="300" width="354" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="A meeting is not proof of policy&lt;br&gt;delivery or effectiveness." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCF0E8;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="841" y="300" width="354" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&lt;b&gt;Source verification and temporal status&lt;/b&gt;&lt;br&gt;Official title / number / effective date · article / annex / page · exact issuer · provenance hash · legal status vs planning horizon" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F4F5;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="405" width="1150" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="&lt;b&gt;Separate coding dimensions&lt;/b&gt; — authority (D), policy articulation (P), mechanism (M), and observed record (A)&lt;br&gt;1 = affirmative evidence · 0 = not observed in complete relevant text · U = unknown · N/A = inapplicable · C = conflict" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#467B80;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="516" width="1150" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="15" target="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Interpret evidence conservatively: documentary visibility, not causation, performance or unobserved practice." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="630" width="1150" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

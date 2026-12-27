@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io Desktop" version="28.2.7" type="device">
+  <diagram id="politika-workflow" name="Page-1">
+    <mxGraphModel dx="1200" dy="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;strokeWidth=2.4;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="8" y="8" width="1224" height="704" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;strokeWidth=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="1208" height="688" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;01 · Retrieval and provenance&lt;/b&gt;&lt;br&gt;&lt;br&gt;One province + ten regencies/cities&lt;br&gt;Official law, plans and action records&lt;br&gt;Search log, date, source URL and hash" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="54" width="354" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;02 · Legal and temporal screening&lt;/b&gt;&lt;br&gt;&lt;br&gt;Verify official full text and legal status&lt;br&gt;Separate planning horizon from repeal&lt;br&gt;2025 baseline and 2026 transition" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="443" y="54" width="354" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;03 · Codebook and extraction&lt;/b&gt;&lt;br&gt;&lt;br&gt;Article, clause or annex row&lt;br&gt;Actor, domain, role and counterpart&lt;br&gt;Distinct authority / plan / mechanism / action" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4F3;strokeColor=#253943;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="841" y="54" width="354" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;04 · Evidence quality checks&lt;/b&gt;&lt;br&gt;&lt;br&gt;Recheck original page and source&lt;br&gt;Resolve conflicts, remove duplicates&lt;br&gt;Audit positive and uncertain records" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCF0E8;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="841" y="340" width="354" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;05 · Dyadic comparison&lt;/b&gt;&lt;br&gt;&lt;br&gt;Named province–local relationships&lt;br&gt;Group mandates stay separate&lt;br&gt;Report observed and unknown coverage" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCF0E8;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="443" y="340" width="354" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;06 · Evidence-linked outputs&lt;/b&gt;&lt;br&gt;&lt;br&gt;Authority and mechanism matrices&lt;br&gt;Timeline, contextual QGIS map&lt;br&gt;Traceable tables and source archive" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCF0E8;strokeColor=#B66435;strokeWidth=1.7;fontFamily=Arial;fontSize=19;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="340" width="354" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.8;strokeColor=#1C3945;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&lt;b&gt;Validation gate&lt;/b&gt;&lt;br&gt;Comparable-source coverage · explicit missingness · contemporaneous legal context · author verification&lt;br&gt;No ranking or effectiveness claim without appropriate evidence. Protocol diagram, not empirical results." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#467B80;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#1C3945;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="580" width="1150" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

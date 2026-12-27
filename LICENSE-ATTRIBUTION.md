@@ -1,0 +1,4 @@
+# Third-party material and attribution
+The included GeoJSON derives from geoBoundaries gbOpen IDN ADM2 2020 (BPS, WFP, OCHA ROAP), CC BY 3.0 IGO: https://creativecommons.org/licenses/by/3.0/igo/. Source open dataset: https://www.geoboundaries.org/. No legal boundary adjudication is intended.
+National inset in QGIS layouts derives from geoBoundaries ADM1 2017, OpenStreetMap contributors/Wambacher (ODbL 1.0): https://opendatacommons.org/licenses/odbl/1-0/ and https://www.openstreetmap.org/copyright. No raw national ADM1 data or external map tiles included.
+Official document metadata and DOI citations link to their respective source providers. No claim of ownership or redistribution permission over linked original works is made. Other original generated research graphics and site content are provided for viewing and documentary review; no broader license grant is implied.
